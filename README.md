@@ -1,3 +1,5 @@
+<img width="864" height="1152" alt="LINKEDIN PROFILE" src="https://github.com/user-attachments/assets/b221045a-c438-4edb-898b-e4943beb3998" />
+
 
 # Hi, I'm Joshua Morning V. Lazaro! 👋
 
